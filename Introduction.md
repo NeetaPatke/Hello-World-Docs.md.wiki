@@ -8,6 +8,6 @@ This document includes instructions to perform the following tasks:
 - Configure
 - Uninstall
 
-    This is a code block.
-    This is the second line of the code block.
-    This is the third line of the code block.
+      This is a code block.
+      This is the second line of the code block.
+      This is the third line of the code block.
