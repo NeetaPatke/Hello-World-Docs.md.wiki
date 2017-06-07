@@ -12,4 +12,4 @@ This document includes instructions to perform the following tasks:
       This is the second line of the code block.
       This is the third line of the code block.
 
-For more information, go to [GitHub](https://github.com/).
+For more information, see [GitHub](https://github.com/).
